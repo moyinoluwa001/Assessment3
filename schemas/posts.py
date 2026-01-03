@@ -1,0 +1,12 @@
+from pydantic import BaseModel
+from typing import Optional
+
+class post(BaseModel):
+    id: int
+    username: str
+    title: str
+    content: str
+    image_filename: Optional[str] = None
+    likes: int = 0
+
+    
